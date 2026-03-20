@@ -1,0 +1,13 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char str[] = "Welcome To Bachha's Code!";
+
+    int length = strlen(str);
+
+    printf("Length of the string: %d\n", length);
+
+    
+    return 0;
+}
